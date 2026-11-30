@@ -9,6 +9,7 @@ dependencies = [
     "ddgs>=9,<10",
     "kagglehub>=1.0.2",
     "mcp>=1.30,<2",
+    "numpy>=2,<3",
     "pydantic>=2.11,<3",
     "python-dotenv>=1.2.2",
     "requests>=2.34.2",

@@ -1,0 +1,772 @@
+[
+  {
+    "id": "q01",
+    "category": "definition",
+    "query": "what is semantic search",
+    "cohort": "original_30",
+    "family": "semantic_search"
+  },
+  {
+    "id": "q02",
+    "category": "technical",
+    "query": "how does a transformer use attention",
+    "cohort": "original_30",
+    "family": "q02"
+  },
+  {
+    "id": "q03",
+    "category": "comparison",
+    "query": "difference between a bi encoder and a cross encoder",
+    "cohort": "original_30",
+    "family": "q03"
+  },
+  {
+    "id": "q04",
+    "category": "definition",
+    "query": "what is a database transaction",
+    "cohort": "original_30",
+    "family": "q04"
+  },
+  {
+    "id": "q05",
+    "category": "definition",
+    "query": "what is the greenhouse effect",
+    "cohort": "original_30",
+    "family": "q05"
+  },
+  {
+    "id": "q06",
+    "category": "definition",
+    "query": "what does an HTTP 404 status code mean",
+    "cohort": "original_30",
+    "family": "q06"
+  },
+  {
+    "id": "q07",
+    "category": "technical",
+    "query": "why does Python have a global interpreter lock",
+    "cohort": "original_30",
+    "family": "q07"
+  },
+  {
+    "id": "q08",
+    "category": "technical",
+    "query": "how does cosine similarity work for text embeddings",
+    "cohort": "original_30",
+    "family": "q08"
+  },
+  {
+    "id": "q09",
+    "category": "technical",
+    "query": "how does DNS resolve a domain name",
+    "cohort": "original_30",
+    "family": "q09"
+  },
+  {
+    "id": "q10",
+    "category": "technical",
+    "query": "why can neural networks overfit training data",
+    "cohort": "original_30",
+    "family": "q10"
+  },
+  {
+    "id": "q11",
+    "category": "comparison",
+    "query": "difference between TCP and UDP",
+    "cohort": "original_30",
+    "family": "q11"
+  },
+  {
+    "id": "q12",
+    "category": "comparison",
+    "query": "precision versus recall in information retrieval",
+    "cohort": "original_30",
+    "family": "q12"
+  },
+  {
+    "id": "q13",
+    "category": "comparison",
+    "query": "difference between solar and lunar eclipses",
+    "cohort": "original_30",
+    "family": "q13"
+  },
+  {
+    "id": "q14",
+    "category": "comparison",
+    "query": "when to use a list versus a set in Python",
+    "cohort": "original_30",
+    "family": "q14"
+  },
+  {
+    "id": "q15",
+    "category": "how_to",
+    "query": "how to undo the last git commit and keep the changes",
+    "cohort": "original_30",
+    "family": "git_undo"
+  },
+  {
+    "id": "q16",
+    "category": "how_to",
+    "query": "how to find duplicate rows in SQL",
+    "cohort": "original_30",
+    "family": "q16"
+  },
+  {
+    "id": "q17",
+    "category": "how_to",
+    "query": "how to propagate a pothos plant in water",
+    "cohort": "original_30",
+    "family": "q17"
+  },
+  {
+    "id": "q18",
+    "category": "how_to",
+    "query": "how to remove a coffee stain from a cotton shirt",
+    "cohort": "original_30",
+    "family": "q18"
+  },
+  {
+    "id": "q19",
+    "category": "ambiguous",
+    "query": "python memory",
+    "cohort": "original_30",
+    "family": "q19"
+  },
+  {
+    "id": "q20",
+    "category": "ambiguous",
+    "query": "jaguar speed",
+    "cohort": "original_30",
+    "family": "q20"
+  },
+  {
+    "id": "q21",
+    "category": "ambiguous",
+    "query": "java streams",
+    "cohort": "original_30",
+    "family": "q21"
+  },
+  {
+    "id": "q22",
+    "category": "ambiguous",
+    "query": "mercury temperature",
+    "cohort": "original_30",
+    "family": "q22"
+  },
+  {
+    "id": "q23",
+    "category": "typo",
+    "query": "what is semntic serch",
+    "cohort": "original_30",
+    "family": "semantic_search"
+  },
+  {
+    "id": "q24",
+    "category": "typo",
+    "query": "how does photosyntesis work",
+    "cohort": "original_30",
+    "family": "q24"
+  },
+  {
+    "id": "q25",
+    "category": "typo",
+    "query": "diffrence between supervised and unsupervised lerning",
+    "cohort": "original_30",
+    "family": "q25"
+  },
+  {
+    "id": "q26",
+    "category": "typo",
+    "query": "how to creat a python virtual enviroment",
+    "cohort": "original_30",
+    "family": "q26"
+  },
+  {
+    "id": "q27",
+    "category": "factual",
+    "query": "why is the sky blue",
+    "cohort": "original_30",
+    "family": "q27"
+  },
+  {
+    "id": "q28",
+    "category": "factual",
+    "query": "what causes ocean tides",
+    "cohort": "original_30",
+    "family": "q28"
+  },
+  {
+    "id": "q29",
+    "category": "factual",
+    "query": "who invented the World Wide Web",
+    "cohort": "original_30",
+    "family": "q29"
+  },
+  {
+    "id": "q30",
+    "category": "factual",
+    "query": "why does salt melt ice",
+    "cohort": "original_30",
+    "family": "q30"
+  },
+  {
+    "id": "q31",
+    "category": "definition",
+    "query": "what is a confidence interval in statistics",
+    "domain": "statistics",
+    "cohort": "new_70",
+    "family": "confidence_intervals"
+  },
+  {
+    "id": "q32",
+    "category": "definition",
+    "query": "what is convergent evolution",
+    "domain": "biology",
+    "cohort": "new_70",
+    "family": "q32"
+  },
+  {
+    "id": "q33",
+    "category": "definition",
+    "query": "what is opportunity cost with an everyday example",
+    "domain": "economics",
+    "cohort": "new_70",
+    "family": "q33"
+  },
+  {
+    "id": "q34",
+    "category": "definition",
+    "query": "what is a rain shadow",
+    "domain": "geography",
+    "cohort": "new_70",
+    "family": "rain_shadow"
+  },
+  {
+    "id": "q35",
+    "category": "definition",
+    "query": "what is depth of field in photography",
+    "domain": "photography",
+    "cohort": "new_70",
+    "family": "q35"
+  },
+  {
+    "id": "q36",
+    "category": "definition",
+    "query": "what is the difference between tolerance and allowance in engineering drawings",
+    "domain": "manufacturing",
+    "cohort": "new_70",
+    "family": "q36"
+  },
+  {
+    "id": "q37",
+    "category": "technical",
+    "query": "how does a buck converter reduce voltage",
+    "domain": "electronics",
+    "cohort": "new_70",
+    "family": "q37"
+  },
+  {
+    "id": "q38",
+    "category": "technical",
+    "query": "why do heat pumps work when the outside air is cold",
+    "domain": "energy",
+    "cohort": "new_70",
+    "family": "q38"
+  },
+  {
+    "id": "q39",
+    "category": "technical",
+    "query": "why does an emulsion separate and how does an emulsifier prevent it",
+    "domain": "chemistry",
+    "cohort": "new_70",
+    "family": "q39"
+  },
+  {
+    "id": "q40",
+    "category": "technical",
+    "query": "how does the Euclidean algorithm find the greatest common divisor",
+    "domain": "mathematics",
+    "cohort": "new_70",
+    "family": "q40"
+  },
+  {
+    "id": "q41",
+    "category": "technical",
+    "query": "why does tempering reduce the brittleness of hardened steel",
+    "domain": "materials",
+    "cohort": "new_70",
+    "family": "q41"
+  },
+  {
+    "id": "q42",
+    "category": "comparison",
+    "query": "Apache Parquet versus CSV for analytical queries",
+    "domain": "data_engineering",
+    "cohort": "new_70",
+    "family": "q42"
+  },
+  {
+    "id": "q43",
+    "category": "comparison",
+    "query": "how do mitosis and meiosis differ in their products",
+    "domain": "biology",
+    "cohort": "new_70",
+    "family": "q43"
+  },
+  {
+    "id": "q44",
+    "category": "comparison",
+    "query": "dynamic versus condenser microphones in an untreated room",
+    "domain": "audio",
+    "cohort": "new_70",
+    "family": "q44"
+  },
+  {
+    "id": "q45",
+    "category": "comparison",
+    "query": "thermoplastics versus thermosetting polymers can both be remelted",
+    "domain": "materials",
+    "cohort": "new_70",
+    "family": "q45"
+  },
+  {
+    "id": "q46",
+    "category": "comparison",
+    "query": "spaced repetition versus rereading for long term retention",
+    "domain": "education",
+    "cohort": "new_70",
+    "family": "q46"
+  },
+  {
+    "id": "q47",
+    "category": "how_to",
+    "query": "how to calculate a weighted average when group sizes differ",
+    "domain": "statistics",
+    "cohort": "new_70",
+    "family": "q47"
+  },
+  {
+    "id": "q48",
+    "category": "how_to",
+    "query": "how to photograph a waterfall with a slow shutter speed in daylight",
+    "domain": "photography",
+    "cohort": "new_70",
+    "family": "q48"
+  },
+  {
+    "id": "q49",
+    "category": "how_to",
+    "query": "how to tell when homemade compost is ready to use",
+    "domain": "gardening",
+    "cohort": "new_70",
+    "family": "q49"
+  },
+  {
+    "id": "q50",
+    "category": "how_to",
+    "query": "how to rescue a split mayonnaise",
+    "domain": "cooking",
+    "cohort": "new_70",
+    "family": "q50"
+  },
+  {
+    "id": "q51",
+    "category": "how_to",
+    "query": "how to deduplicate a list of dictionaries by one key in Python while preserving order",
+    "domain": "programming",
+    "cohort": "new_70",
+    "family": "q51"
+  },
+  {
+    "id": "q52",
+    "category": "how_to",
+    "query": "how to read the resistance of a four band resistor",
+    "domain": "electronics",
+    "cohort": "new_70",
+    "family": "q52"
+  },
+  {
+    "id": "q53",
+    "category": "ambiguous",
+    "query": "rust ownership",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q53"
+  },
+  {
+    "id": "q54",
+    "category": "ambiguous",
+    "query": "apple storage",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q54"
+  },
+  {
+    "id": "q55",
+    "category": "ambiguous",
+    "query": "bass frequency",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q55"
+  },
+  {
+    "id": "q56",
+    "category": "ambiguous",
+    "query": "saturn rings",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q56"
+  },
+  {
+    "id": "q57",
+    "category": "ambiguous",
+    "query": "bridge load",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q57"
+  },
+  {
+    "id": "q58",
+    "category": "ambiguous",
+    "query": "spring tension",
+    "domain": "ambiguous",
+    "cohort": "new_70",
+    "family": "q58"
+  },
+  {
+    "id": "q59",
+    "category": "typo",
+    "query": "why do volcanos ocur at tectonic plate boundries",
+    "domain": "geography",
+    "cohort": "new_70",
+    "family": "q59"
+  },
+  {
+    "id": "q60",
+    "category": "typo",
+    "query": "why dos bread dough not rize",
+    "domain": "cooking",
+    "cohort": "new_70",
+    "family": "q60"
+  },
+  {
+    "id": "q61",
+    "category": "typo",
+    "query": "diffrence between refelction and refraction of light",
+    "domain": "physics",
+    "cohort": "new_70",
+    "family": "q61"
+  },
+  {
+    "id": "q62",
+    "category": "typo",
+    "query": "how to fix modulenotfounderror after instalng with pip",
+    "domain": "programming",
+    "cohort": "new_70",
+    "family": "q62"
+  },
+  {
+    "id": "q63",
+    "category": "typo",
+    "query": "what is survivorship bais in statisitcs",
+    "domain": "statistics",
+    "cohort": "new_70",
+    "family": "q63"
+  },
+  {
+    "id": "q64",
+    "category": "typo",
+    "query": "how to germnate tomato seads indoors",
+    "domain": "gardening",
+    "cohort": "new_70",
+    "family": "q64"
+  },
+  {
+    "id": "q65",
+    "category": "factual",
+    "query": "why was the Suez Canal built",
+    "domain": "history",
+    "cohort": "new_70",
+    "family": "q65"
+  },
+  {
+    "id": "q66",
+    "category": "factual",
+    "query": "why is a day on Venus longer than its year",
+    "domain": "astronomy",
+    "cohort": "new_70",
+    "family": "q66"
+  },
+  {
+    "id": "q67",
+    "category": "factual",
+    "query": "how can penguins keep their feet from freezing",
+    "domain": "biology",
+    "cohort": "new_70",
+    "family": "q67"
+  },
+  {
+    "id": "q68",
+    "category": "factual",
+    "query": "why do rivers form meanders",
+    "domain": "geography",
+    "cohort": "new_70",
+    "family": "q68"
+  },
+  {
+    "id": "q69",
+    "category": "factual",
+    "query": "why does a metal spoon feel colder than a wooden spoon at the same temperature",
+    "domain": "physics",
+    "cohort": "new_70",
+    "family": "q69"
+  },
+  {
+    "id": "q70",
+    "category": "factual",
+    "query": "what role did the Rosetta Stone play in deciphering Egyptian hieroglyphs",
+    "domain": "history",
+    "cohort": "new_70",
+    "family": "q70"
+  },
+  {
+    "id": "q71",
+    "category": "troubleshooting",
+    "query": "my Python list changes when I modify a different list assigned with equals why",
+    "domain": "programming",
+    "cohort": "new_70",
+    "family": "q71"
+  },
+  {
+    "id": "q72",
+    "category": "troubleshooting",
+    "query": "SQL left join loses rows after adding a where condition on the right table",
+    "domain": "databases",
+    "cohort": "new_70",
+    "family": "q72"
+  },
+  {
+    "id": "q73",
+    "category": "troubleshooting",
+    "query": "website works by IP address but not by domain name what should I check",
+    "domain": "networking",
+    "cohort": "new_70",
+    "family": "q73"
+  },
+  {
+    "id": "q74",
+    "category": "troubleshooting",
+    "query": "Docker container exits immediately after starting an interactive shell",
+    "domain": "containers",
+    "cohort": "new_70",
+    "family": "q74"
+  },
+  {
+    "id": "q75",
+    "category": "troubleshooting",
+    "query": "USB microphone audio is clipping even when the software volume is low",
+    "domain": "audio",
+    "cohort": "new_70",
+    "family": "q75"
+  },
+  {
+    "id": "q76",
+    "category": "troubleshooting",
+    "query": "indoor photos have horizontal dark bands under LED lights",
+    "domain": "photography",
+    "cohort": "new_70",
+    "family": "q76"
+  },
+  {
+    "id": "q77",
+    "category": "troubleshooting",
+    "query": "seedlings grow tall and thin and fall over near a window",
+    "domain": "gardening",
+    "cohort": "new_70",
+    "family": "q77"
+  },
+  {
+    "id": "q78",
+    "category": "troubleshooting",
+    "query": "rice is burnt on the bottom but still hard on top what went wrong",
+    "domain": "cooking",
+    "cohort": "new_70",
+    "family": "q78"
+  },
+  {
+    "id": "q79",
+    "category": "troubleshooting",
+    "query": "breadboard LED does not light even though supply voltage is present",
+    "domain": "electronics",
+    "cohort": "new_70",
+    "family": "q79"
+  },
+  {
+    "id": "q80",
+    "category": "troubleshooting",
+    "query": "pandas merge unexpectedly increases the number of rows",
+    "domain": "data_engineering",
+    "cohort": "new_70",
+    "family": "q80"
+  },
+  {
+    "id": "q81",
+    "category": "constraint",
+    "query": "read a large text file line by line in Python without loading it all into memory",
+    "domain": "programming",
+    "cohort": "new_70",
+    "family": "q81"
+  },
+  {
+    "id": "q82",
+    "category": "constraint",
+    "query": "undo a pushed git commit on a shared branch without rewriting history",
+    "domain": "version_control",
+    "cohort": "new_70",
+    "family": "git_undo"
+  },
+  {
+    "id": "q83",
+    "category": "constraint",
+    "query": "find customers with no orders using SQL without using NOT IN",
+    "domain": "databases",
+    "cohort": "new_70",
+    "family": "q83"
+  },
+  {
+    "id": "q84",
+    "category": "constraint",
+    "query": "thicken a vegetable soup without dairy or wheat flour",
+    "domain": "cooking",
+    "cohort": "new_70",
+    "family": "q84"
+  },
+  {
+    "id": "q85",
+    "category": "constraint",
+    "query": "grow herbs indoors on a north facing window without grow lights",
+    "domain": "gardening",
+    "cohort": "new_70",
+    "family": "q85"
+  },
+  {
+    "id": "q86",
+    "category": "constraint",
+    "query": "measure DC current with a multimeter without shorting the supply",
+    "domain": "electronics",
+    "cohort": "new_70",
+    "family": "q86"
+  },
+  {
+    "id": "q87",
+    "category": "constraint",
+    "query": "test whether an integer is a power of two without using logarithms",
+    "domain": "mathematics",
+    "cohort": "new_70",
+    "family": "q87"
+  },
+  {
+    "id": "q88",
+    "category": "constraint",
+    "query": "reduce camera shake in low light without a tripod or flash",
+    "domain": "photography",
+    "cohort": "new_70",
+    "family": "q88"
+  },
+  {
+    "id": "q89",
+    "category": "constraint",
+    "query": "select the latest row per group in SQL when timestamps can tie",
+    "domain": "data_engineering",
+    "cohort": "new_70",
+    "family": "q89"
+  },
+  {
+    "id": "q90",
+    "category": "constraint",
+    "query": "design an LRU cache with constant time get and put operations",
+    "domain": "computer_science",
+    "cohort": "new_70",
+    "family": "q90"
+  },
+  {
+    "id": "q91",
+    "category": "multi_part",
+    "query": "what is data leakage in machine learning and how can a pipeline prevent it during cross validation",
+    "domain": "machine_learning",
+    "cohort": "new_70",
+    "family": "q91"
+  },
+  {
+    "id": "q92",
+    "category": "multi_part",
+    "query": "how do a confidence interval and a prediction interval differ and which one is wider",
+    "domain": "statistics",
+    "cohort": "new_70",
+    "family": "confidence_intervals"
+  },
+  {
+    "id": "q93",
+    "category": "multi_part",
+    "query": "how does fertilizer runoff cause an algal bloom and why does oxygen then decrease",
+    "domain": "ecology",
+    "cohort": "new_70",
+    "family": "q93"
+  },
+  {
+    "id": "q94",
+    "category": "multi_part",
+    "query": "how do lithium ion batteries store energy and why does capacity decline with cycling",
+    "domain": "energy",
+    "cohort": "new_70",
+    "family": "q94"
+  },
+  {
+    "id": "q95",
+    "category": "multi_part",
+    "query": "what causes a database deadlock and how is it different from a long running lock wait",
+    "domain": "databases",
+    "cohort": "new_70",
+    "family": "q95"
+  },
+  {
+    "id": "q96",
+    "category": "multi_part",
+    "query": "why does the Moon show the same face to Earth and does it still rotate",
+    "domain": "astronomy",
+    "cohort": "new_70",
+    "family": "q96"
+  },
+  {
+    "id": "q97",
+    "category": "multi_part",
+    "query": "what is an idempotent HTTP request and why does it matter when retrying after a timeout",
+    "domain": "programming",
+    "cohort": "new_70",
+    "family": "q97"
+  },
+  {
+    "id": "q98",
+    "category": "multi_part",
+    "query": "why does stainless steel resist corrosion and under what conditions can it still rust",
+    "domain": "materials",
+    "cohort": "new_70",
+    "family": "q98"
+  },
+  {
+    "id": "q99",
+    "category": "multi_part",
+    "query": "how do mountains affect rainfall on the windward and leeward sides",
+    "domain": "geography",
+    "cohort": "new_70",
+    "family": "rain_shadow"
+  },
+  {
+    "id": "q100",
+    "category": "multi_part",
+    "query": "what is retrieval practice and how can feedback improve its effectiveness",
+    "domain": "education",
+    "cohort": "new_70",
+    "family": "q100"
+  }
+]

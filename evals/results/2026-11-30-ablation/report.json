@@ -1,0 +1,4395 @@
+{
+  "created_at": "2026-11-30T09:49:20.868967+00:00",
+  "status": "complete",
+  "label_source": "local_llm_unvalidated",
+  "requested_queries": 100,
+  "completed_queries": 100,
+  "candidate_judgments": 1951,
+  "grade_counts": {
+    "3": 1194,
+    "2": 569,
+    "1": 91,
+    "0": 97
+  },
+  "protocol_hash": "985025d11e92f4bcb559440d7cbb6bf60560277367d3b41f0eef0722a66d5b45",
+  "query_set_hash": "7f6839ed735986df2097cdc4d6620fc675380e69f315c96d34e977e3400945b9",
+  "cohorts": {
+    "original_30": {
+      "queries": 30,
+      "aggregate": {
+        "provider": {
+          "ndcg": 0.8787965615497738,
+          "ndcg_queries": 30,
+          "precision": 0.96,
+          "precision_queries": 30
+        },
+        "bi_encoder": {
+          "ndcg": 0.7153420285178272,
+          "ndcg_queries": 30,
+          "precision": 0.82,
+          "precision_queries": 30
+        },
+        "cross_encoder": {
+          "ndcg": 0.8710549631454964,
+          "ndcg_queries": 30,
+          "precision": 0.96,
+          "precision_queries": 30
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8580028960137459,
+          "ndcg_queries": 30,
+          "precision": 0.9666666666666667,
+          "precision_queries": 30
+        }
+      },
+      "comparisons": [
+        {
+          "a": "bi_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": -0.1634545330319466,
+          "cluster_bootstrap_95_ci": [
+            -0.23647433196214307,
+            -0.09215089566694687
+          ],
+          "cluster_sign_flip_p": 0.00018999810001899982,
+          "wins": 5,
+          "ties": 6,
+          "losses": 19,
+          "holm_p": 0.0022799772002279977
+        },
+        {
+          "a": "bi_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": -0.14,
+          "cluster_bootstrap_95_ci": [
+            -0.22000000000000003,
+            -0.06666666666666667
+          ],
+          "cluster_sign_flip_p": 0.001979980200197998,
+          "wins": 2,
+          "ties": 15,
+          "losses": 13,
+          "holm_p": 0.013859861401385986
+        },
+        {
+          "a": "cross_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": -0.007741598404277463,
+          "cluster_bootstrap_95_ci": [
+            -0.05042436805292532,
+            0.030239456482853578
+          ],
+          "cluster_sign_flip_p": 0.7210327896721033,
+          "wins": 8,
+          "ties": 11,
+          "losses": 11,
+          "holm_p": 1
+        },
+        {
+          "a": "cross_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.0,
+          "cluster_bootstrap_95_ci": [
+            -0.04,
+            0.034482758620689655
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 3,
+          "ties": 25,
+          "losses": 2,
+          "holm_p": 1
+        },
+        {
+          "a": "cross_encoder",
+          "b": "bi_encoder",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.15571293462766914,
+          "cluster_bootstrap_95_ci": [
+            0.08102440683390245,
+            0.23356300225804968
+          ],
+          "cluster_sign_flip_p": 0.00047999520004799953,
+          "wins": 20,
+          "ties": 6,
+          "losses": 4,
+          "holm_p": 0.004799952000479995
+        },
+        {
+          "a": "cross_encoder",
+          "b": "bi_encoder",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.14,
+          "cluster_bootstrap_95_ci": [
+            0.07586206896551727,
+            0.20689655172413796
+          ],
+          "cluster_sign_flip_p": 0.00022999770002299976,
+          "wins": 13,
+          "ties": 17,
+          "losses": 0,
+          "holm_p": 0.0025299747002529975
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": -0.020793665536027836,
+          "cluster_bootstrap_95_ci": [
+            -0.060440582009812484,
+            0.019764508671984156
+          ],
+          "cluster_sign_flip_p": 0.32661673383266165,
+          "wins": 6,
+          "ties": 11,
+          "losses": 13,
+          "holm_p": 1
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.006666666666666669,
+          "cluster_bootstrap_95_ci": [
+            -0.026666666666666658,
+            0.04516129032258065
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 2,
+          "ties": 26,
+          "losses": 2,
+          "holm_p": 1
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "bi_encoder",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.14266086749591878,
+          "cluster_bootstrap_95_ci": [
+            0.07024344626207284,
+            0.21848454000777628
+          ],
+          "cluster_sign_flip_p": 0.000949990500094999,
+          "wins": 17,
+          "ties": 5,
+          "losses": 8,
+          "holm_p": 0.007829921700782993
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "bi_encoder",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.14666666666666667,
+          "cluster_bootstrap_95_ci": [
+            0.07586206896551725,
+            0.22068965517241385
+          ],
+          "cluster_sign_flip_p": 0.0008699913000869992,
+          "wins": 13,
+          "ties": 16,
+          "losses": 1,
+          "holm_p": 0.007829921700782993
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "cross_encoder",
+          "metric": "ndcg",
+          "queries": 30,
+          "families": 29,
+          "delta": -0.013052067131750372,
+          "cluster_bootstrap_95_ci": [
+            -0.038998490075309415,
+            0.012124851872257703
+          ],
+          "cluster_sign_flip_p": 0.3311066889331107,
+          "wins": 9,
+          "ties": 13,
+          "losses": 8,
+          "holm_p": 1
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "cross_encoder",
+          "metric": "precision",
+          "queries": 30,
+          "families": 29,
+          "delta": 0.006666666666666669,
+          "cluster_bootstrap_95_ci": [
+            -0.02068965517241379,
+            0.034482758620689655
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 3,
+          "ties": 25,
+          "losses": 2,
+          "holm_p": 1
+        }
+      ]
+    },
+    "new_70": {
+      "queries": 70,
+      "aggregate": {
+        "provider": {
+          "ndcg": 0.8713950032794482,
+          "ndcg_queries": 70,
+          "precision": 0.96,
+          "precision_queries": 70
+        },
+        "bi_encoder": {
+          "ndcg": 0.8060025922322038,
+          "ndcg_queries": 70,
+          "precision": 0.9400000000000001,
+          "precision_queries": 70
+        },
+        "cross_encoder": {
+          "ndcg": 0.8437164930625314,
+          "ndcg_queries": 70,
+          "precision": 0.96,
+          "precision_queries": 70
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8592680826541889,
+          "ndcg_queries": 70,
+          "precision": 0.9628571428571429,
+          "precision_queries": 70
+        }
+      },
+      "comparisons": [
+        {
+          "a": "bi_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": -0.06539241104724426,
+          "cluster_bootstrap_95_ci": [
+            -0.10456735463517222,
+            -0.02750542249356589
+          ],
+          "cluster_sign_flip_p": 0.0012399876001239988,
+          "wins": 17,
+          "ties": 19,
+          "losses": 34,
+          "holm_p": 0.014879851201487986
+        },
+        {
+          "a": "bi_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": -0.02,
+          "cluster_bootstrap_95_ci": [
+            -0.043478260869565216,
+            0.0028169014084507035
+          ],
+          "cluster_sign_flip_p": 0.14429855701442987,
+          "wins": 4,
+          "ties": 56,
+          "losses": 10,
+          "holm_p": 0.7504724952750472
+        },
+        {
+          "a": "cross_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": -0.027678510216916783,
+          "cluster_bootstrap_95_ci": [
+            -0.05935333197829239,
+            0.004580809505106387
+          ],
+          "cluster_sign_flip_p": 0.0938090619093809,
+          "wins": 19,
+          "ties": 23,
+          "losses": 28,
+          "holm_p": 0.7504724952750472
+        },
+        {
+          "a": "cross_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.0,
+          "cluster_bootstrap_95_ci": [
+            -0.017391304347826084,
+            0.017391304347826084
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 5,
+          "ties": 60,
+          "losses": 5,
+          "holm_p": 1
+        },
+        {
+          "a": "cross_encoder",
+          "b": "bi_encoder",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.03771390083032749,
+          "cluster_bootstrap_95_ci": [
+            0.00879873502043139,
+            0.0679494286769434
+          ],
+          "cluster_sign_flip_p": 0.014029859701402986,
+          "wins": 30,
+          "ties": 24,
+          "losses": 16,
+          "holm_p": 0.14029859701402986
+        },
+        {
+          "a": "cross_encoder",
+          "b": "bi_encoder",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.02,
+          "cluster_bootstrap_95_ci": [
+            0.002816901408450702,
+            0.041176470588235294
+          ],
+          "cluster_sign_flip_p": 0.09402905970940291,
+          "wins": 6,
+          "ties": 63,
+          "losses": 1,
+          "holm_p": 0.7504724952750472
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "provider",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": -0.012126920625259344,
+          "cluster_bootstrap_95_ci": [
+            -0.04318570702117161,
+            0.019770408642684166
+          ],
+          "cluster_sign_flip_p": 0.45529544704552954,
+          "wins": 18,
+          "ties": 25,
+          "losses": 27,
+          "holm_p": 1
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "provider",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.002857142857142857,
+          "cluster_bootstrap_95_ci": [
+            -0.014705882352941173,
+            0.022222222222222216
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 6,
+          "ties": 59,
+          "losses": 5,
+          "holm_p": 1
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "bi_encoder",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.05326549042198493,
+          "cluster_bootstrap_95_ci": [
+            0.01892824688086172,
+            0.08960308670290947
+          ],
+          "cluster_sign_flip_p": 0.003679963200367996,
+          "wins": 30,
+          "ties": 23,
+          "losses": 17,
+          "holm_p": 0.04047959520404796
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "bi_encoder",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.022857142857142854,
+          "cluster_bootstrap_95_ci": [
+            -3.1720657846433043e-18,
+            0.04857142857142857
+          ],
+          "cluster_sign_flip_p": 0.11764882351176488,
+          "wins": 7,
+          "ties": 62,
+          "losses": 1,
+          "holm_p": 0.7504724952750472
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "cross_encoder",
+          "metric": "ndcg",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.015551589591657443,
+          "cluster_bootstrap_95_ci": [
+            0.0007427732904575845,
+            0.031883668568508904
+          ],
+          "cluster_sign_flip_p": 0.05391946080539194,
+          "wins": 17,
+          "ties": 44,
+          "losses": 9,
+          "holm_p": 0.4852751472485275
+        },
+        {
+          "a": "direct_cross_encoder",
+          "b": "cross_encoder",
+          "metric": "precision",
+          "queries": 70,
+          "families": 68,
+          "delta": 0.002857142857142857,
+          "cluster_bootstrap_95_ci": [
+            -0.005797101449275361,
+            0.013888888888888886
+          ],
+          "cluster_sign_flip_p": 1.0,
+          "wins": 2,
+          "ties": 67,
+          "losses": 1,
+          "holm_p": 1
+        }
+      ]
+    }
+  },
+  "combined": {
+    "queries": 100,
+    "aggregate": {
+      "provider": {
+        "ndcg": 0.8736154707605458,
+        "ndcg_queries": 100,
+        "precision": 0.96,
+        "precision_queries": 100
+      },
+      "bi_encoder": {
+        "ndcg": 0.7788044231178909,
+        "ndcg_queries": 100,
+        "precision": 0.904,
+        "precision_queries": 100
+      },
+      "cross_encoder": {
+        "ndcg": 0.8519180340874208,
+        "ndcg_queries": 100,
+        "precision": 0.96,
+        "precision_queries": 100
+      },
+      "direct_cross_encoder": {
+        "ndcg": 0.858888526662056,
+        "ndcg_queries": 100,
+        "precision": 0.964,
+        "precision_queries": 100
+      }
+    },
+    "comparisons": [
+      {
+        "a": "bi_encoder",
+        "b": "provider",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": -0.094811047642655,
+        "cluster_bootstrap_95_ci": [
+          -0.13131470336911674,
+          -0.059710767281363424
+        ],
+        "cluster_sign_flip_p": 9.99990000099999e-06,
+        "wins": 22,
+        "ties": 25,
+        "losses": 53,
+        "holm_p": 0.00011999880001199988
+      },
+      {
+        "a": "bi_encoder",
+        "b": "provider",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": -0.055999999999999994,
+        "cluster_bootstrap_95_ci": [
+          -0.08712871287128712,
+          -0.027450980392156866
+        ],
+        "cluster_sign_flip_p": 0.0004599954000459995,
+        "wins": 6,
+        "ties": 71,
+        "losses": 23,
+        "holm_p": 0.003219967800321997
+      },
+      {
+        "a": "cross_encoder",
+        "b": "provider",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": -0.02169743667312499,
+        "cluster_bootstrap_95_ci": [
+          -0.047163162974421746,
+          0.0036518513403801097
+        ],
+        "cluster_sign_flip_p": 0.0998790012099879,
+        "wins": 27,
+        "ties": 34,
+        "losses": 39,
+        "holm_p": 0.5992740072599274
+      },
+      {
+        "a": "cross_encoder",
+        "b": "provider",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.0,
+        "cluster_bootstrap_95_ci": [
+          -0.01649484536082474,
+          0.01616161616161616
+        ],
+        "cluster_sign_flip_p": 1.0,
+        "wins": 8,
+        "ties": 85,
+        "losses": 7,
+        "holm_p": 1
+      },
+      {
+        "a": "cross_encoder",
+        "b": "bi_encoder",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.07311361096952998,
+        "cluster_bootstrap_95_ci": [
+          0.04128854668876751,
+          0.10681393045545773
+        ],
+        "cluster_sign_flip_p": 3.999960000399996e-05,
+        "wins": 50,
+        "ties": 30,
+        "losses": 20,
+        "holm_p": 0.00039999600003999964
+      },
+      {
+        "a": "cross_encoder",
+        "b": "bi_encoder",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.055999999999999994,
+        "cluster_bootstrap_95_ci": [
+          0.030927835051546393,
+          0.084
+        ],
+        "cluster_sign_flip_p": 4.999950000499995e-05,
+        "wins": 19,
+        "ties": 80,
+        "losses": 1,
+        "holm_p": 0.00044999550004499957
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "provider",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": -0.014726944098489892,
+        "cluster_bootstrap_95_ci": [
+          -0.03955948652223464,
+          0.010627668288132568
+        ],
+        "cluster_sign_flip_p": 0.25423745762542377,
+        "wins": 24,
+        "ties": 36,
+        "losses": 40,
+        "holm_p": 1
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "provider",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.004000000000000001,
+        "cluster_bootstrap_95_ci": [
+          -0.012121212121212118,
+          0.020618556701030927
+        ],
+        "cluster_sign_flip_p": 0.8157118428815712,
+        "wins": 8,
+        "ties": 85,
+        "losses": 7,
+        "holm_p": 1
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "bi_encoder",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.08008410354416508,
+        "cluster_bootstrap_95_ci": [
+          0.04643989598549954,
+          0.1154058723464774
+        ],
+        "cluster_sign_flip_p": 9.99990000099999e-06,
+        "wins": 47,
+        "ties": 28,
+        "losses": 25,
+        "holm_p": 0.00011999880001199988
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "bi_encoder",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.06,
+        "cluster_bootstrap_95_ci": [
+          0.03125,
+          0.09108910891089109
+        ],
+        "cluster_sign_flip_p": 0.00021999780002199978,
+        "wins": 20,
+        "ties": 78,
+        "losses": 2,
+        "holm_p": 0.0017599824001759982
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "cross_encoder",
+        "metric": "ndcg",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.006970492574635096,
+        "cluster_bootstrap_95_ci": [
+          -0.006243686262462686,
+          0.02079732190937092
+        ],
+        "cluster_sign_flip_p": 0.3196668033319667,
+        "wins": 26,
+        "ties": 57,
+        "losses": 17,
+        "holm_p": 1
+      },
+      {
+        "a": "direct_cross_encoder",
+        "b": "cross_encoder",
+        "metric": "precision",
+        "queries": 100,
+        "families": 96,
+        "delta": 0.004000000000000001,
+        "cluster_bootstrap_95_ci": [
+          -0.0061224489795918356,
+          0.01568627450980392
+        ],
+        "cluster_sign_flip_p": 0.7291527084729152,
+        "wins": 5,
+        "ties": 92,
+        "losses": 3,
+        "holm_p": 1
+      }
+    ]
+  },
+  "exclusions": [],
+  "per_query": [
+    {
+      "id": "q01",
+      "category": "definition",
+      "query": "what is semantic search",
+      "cohort": "original_30",
+      "family": "semantic_search",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2977.32,
+        "bi_encoder_ms": 1465.51,
+        "cross_encoder_ms": 773.86,
+        "direct_cross_encoder_ms": 1384.7678000020096
+      }
+    },
+    {
+      "id": "q02",
+      "category": "technical",
+      "query": "how does a transformer use attention",
+      "cohort": "original_30",
+      "family": "q02",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.5302704544515309,
+          "precision": 0.6
+        },
+        "bi_encoder": {
+          "ndcg": 0.6454174924602563,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.6950086224622003,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8286434871574538,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.3076923076923077,
+      "shortlist_oracle_ndcg_at_5": 0.6950086224622003,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 1974.17,
+        "bi_encoder_ms": 2666.84,
+        "cross_encoder_ms": 1351.1,
+        "direct_cross_encoder_ms": 2715.738399998372
+      }
+    },
+    {
+      "id": "q03",
+      "category": "comparison",
+      "query": "difference between a bi encoder and a cross encoder",
+      "cohort": "original_30",
+      "family": "q03",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8165832016561192,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7092912526226147,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5555555555555556,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 4580.63,
+        "bi_encoder_ms": 1888.73,
+        "cross_encoder_ms": 1002.07,
+        "direct_cross_encoder_ms": 2102.5966000015615
+      }
+    },
+    {
+      "id": "q04",
+      "category": "definition",
+      "query": "what is a database transaction",
+      "cohort": "original_30",
+      "family": "q04",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2515.24,
+        "bi_encoder_ms": 1677.68,
+        "cross_encoder_ms": 797.86,
+        "direct_cross_encoder_ms": 1671.120899998641
+      }
+    },
+    {
+      "id": "q05",
+      "category": "definition",
+      "query": "what is the greenhouse effect",
+      "cohort": "original_30",
+      "family": "q05",
+      "candidate_count": 18,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2582.58,
+        "bi_encoder_ms": 1556.55,
+        "cross_encoder_ms": 913.34,
+        "direct_cross_encoder_ms": 1505.822299997817
+      }
+    },
+    {
+      "id": "q06",
+      "category": "definition",
+      "query": "what does an HTTP 404 status code mean",
+      "cohort": "original_30",
+      "family": "q06",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 6,
+      "timings_ms": {
+        "fetch_ms": 2572.39,
+        "bi_encoder_ms": 1737.97,
+        "cross_encoder_ms": 891.73,
+        "direct_cross_encoder_ms": 1772.8494000002684
+      }
+    },
+    {
+      "id": "q07",
+      "category": "technical",
+      "query": "why does Python have a global interpreter lock",
+      "cohort": "original_30",
+      "family": "q07",
+      "candidate_count": 17,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.47455189204944886,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5384615384615384,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 6,
+      "timings_ms": {
+        "fetch_ms": 2657.14,
+        "bi_encoder_ms": 1565.45,
+        "cross_encoder_ms": 901.09,
+        "direct_cross_encoder_ms": 1584.2842999991262
+      }
+    },
+    {
+      "id": "q08",
+      "category": "technical",
+      "query": "how does cosine similarity work for text embeddings",
+      "cohort": "original_30",
+      "family": "q08",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8196294557259916,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6191922895841276,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.7906355891969594,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6363636363636364,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 4,
+      "timings_ms": {
+        "fetch_ms": 2696.42,
+        "bi_encoder_ms": 2674.0,
+        "cross_encoder_ms": 1462.15,
+        "direct_cross_encoder_ms": 2939.1541999975743
+      }
+    },
+    {
+      "id": "q09",
+      "category": "technical",
+      "query": "how does DNS resolve a domain name",
+      "cohort": "original_30",
+      "family": "q09",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2595.0,
+        "bi_encoder_ms": 1897.55,
+        "cross_encoder_ms": 1136.81,
+        "direct_cross_encoder_ms": 2124.044500000309
+      }
+    },
+    {
+      "id": "q10",
+      "category": "technical",
+      "query": "why can neural networks overfit training data",
+      "cohort": "original_30",
+      "family": "q10",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 6374.11,
+        "bi_encoder_ms": 2362.21,
+        "cross_encoder_ms": 991.04,
+        "direct_cross_encoder_ms": 2152.726400003303
+      }
+    },
+    {
+      "id": "q11",
+      "category": "comparison",
+      "query": "difference between TCP and UDP",
+      "cohort": "original_30",
+      "family": "q11",
+      "candidate_count": 16,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6666666666666666,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 2704.92,
+        "bi_encoder_ms": 1745.84,
+        "cross_encoder_ms": 1006.4,
+        "direct_cross_encoder_ms": 1793.062500000815
+      }
+    },
+    {
+      "id": "q12",
+      "category": "comparison",
+      "query": "precision versus recall in information retrieval",
+      "cohort": "original_30",
+      "family": "q12",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.23304241499414702,
+          "precision": 0.4
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.4666666666666667,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 3658.73,
+        "bi_encoder_ms": 2695.51,
+        "cross_encoder_ms": 925.34,
+        "direct_cross_encoder_ms": 2555.5706000013743
+      }
+    },
+    {
+      "id": "q13",
+      "category": "comparison",
+      "query": "difference between solar and lunar eclipses",
+      "cohort": "original_30",
+      "family": "q13",
+      "candidate_count": 15,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.4174332844232195,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 4,
+      "timings_ms": {
+        "fetch_ms": 2469.74,
+        "bi_encoder_ms": 1504.67,
+        "cross_encoder_ms": 1008.79,
+        "direct_cross_encoder_ms": 1448.130199998559
+      }
+    },
+    {
+      "id": "q14",
+      "category": "comparison",
+      "query": "when to use a list versus a set in Python",
+      "cohort": "original_30",
+      "family": "q14",
+      "candidate_count": 18,
+      "methods": {
+        "provider": {
+          "ndcg": 0.785450975830099,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.6333513308383866,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.8804314282932715,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8804314282932715,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 3097.17,
+        "bi_encoder_ms": 1546.43,
+        "cross_encoder_ms": 982.54,
+        "direct_cross_encoder_ms": 1712.995800000499
+      }
+    },
+    {
+      "id": "q15",
+      "category": "how_to",
+      "query": "how to undo the last git commit and keep the changes",
+      "cohort": "original_30",
+      "family": "git_undo",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 5117.21,
+        "bi_encoder_ms": 3091.81,
+        "cross_encoder_ms": 1544.37,
+        "direct_cross_encoder_ms": 3100.856000000931
+      }
+    },
+    {
+      "id": "q16",
+      "category": "how_to",
+      "query": "how to find duplicate rows in SQL",
+      "cohort": "original_30",
+      "family": "q16",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7446551257189392,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.4444444444444444,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2622.13,
+        "bi_encoder_ms": 2341.31,
+        "cross_encoder_ms": 1012.52,
+        "direct_cross_encoder_ms": 2383.4900000001653
+      }
+    },
+    {
+      "id": "q17",
+      "category": "how_to",
+      "query": "how to propagate a pothos plant in water",
+      "cohort": "original_30",
+      "family": "q17",
+      "candidate_count": 17,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7538726900073175,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5169284732317916,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.6582973776825884,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6582973776825884,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6428571428571429,
+      "shortlist_oracle_ndcg_at_5": 0.90976723004651,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 2515.31,
+        "bi_encoder_ms": 1729.36,
+        "cross_encoder_ms": 1127.0,
+        "direct_cross_encoder_ms": 1852.430100003403
+      }
+    },
+    {
+      "id": "q18",
+      "category": "how_to",
+      "query": "how to remove a coffee stain from a cotton shirt",
+      "cohort": "original_30",
+      "family": "q18",
+      "candidate_count": 18,
+      "methods": {
+        "provider": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.23304241499414702,
+          "precision": 0.4
+        },
+        "cross_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6343169226155623,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.38461538461538464,
+      "shortlist_oracle_ndcg_at_5": 0.8415580415114009,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 2556.34,
+        "bi_encoder_ms": 1949.75,
+        "cross_encoder_ms": 1086.73,
+        "direct_cross_encoder_ms": 1964.5659000016167
+      }
+    },
+    {
+      "id": "q19",
+      "category": "ambiguous",
+      "query": "python memory",
+      "cohort": "original_30",
+      "family": "q19",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.830419897363192,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.426100434153218,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.830419897363192,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8539316501572934,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2589.31,
+        "bi_encoder_ms": 2223.65,
+        "cross_encoder_ms": 1054.66,
+        "direct_cross_encoder_ms": 2332.5396000000183
+      }
+    },
+    {
+      "id": "q20",
+      "category": "ambiguous",
+      "query": "jaguar speed",
+      "cohort": "original_30",
+      "family": "q20",
+      "candidate_count": 17,
+      "methods": {
+        "provider": {
+          "ndcg": 0.731219838408024,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6399453854227659,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.3492366380453807,
+          "precision": 0.6
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5087402751990023,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5833333333333334,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 2335.96,
+        "bi_encoder_ms": 2348.6,
+        "cross_encoder_ms": 510.74,
+        "direct_cross_encoder_ms": 2140.193300001556
+      }
+    },
+    {
+      "id": "q21",
+      "category": "ambiguous",
+      "query": "java streams",
+      "cohort": "original_30",
+      "family": "q21",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5870133870600276,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6666666666666666,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 2610.0,
+        "bi_encoder_ms": 2681.97,
+        "cross_encoder_ms": 1116.43,
+        "direct_cross_encoder_ms": 2303.8406999985455
+      }
+    },
+    {
+      "id": "q22",
+      "category": "ambiguous",
+      "query": "mercury temperature",
+      "cohort": "original_30",
+      "family": "q22",
+      "candidate_count": 18,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2457.66,
+        "bi_encoder_ms": 2342.89,
+        "cross_encoder_ms": 1300.52,
+        "direct_cross_encoder_ms": 2328.794100001687
+      }
+    },
+    {
+      "id": "q23",
+      "category": "typo",
+      "query": "what is semntic serch",
+      "cohort": "original_30",
+      "family": "semantic_search",
+      "candidate_count": 16,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7092912526226147,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6428571428571429,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 4587.37,
+        "bi_encoder_ms": 1887.18,
+        "cross_encoder_ms": 1122.78,
+        "direct_cross_encoder_ms": 1779.2625000001863
+      }
+    },
+    {
+      "id": "q24",
+      "category": "typo",
+      "query": "how does photosyntesis work",
+      "cohort": "original_30",
+      "family": "q24",
+      "candidate_count": 17,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8165832016561192,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.6428571428571429,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 5,
+      "timings_ms": {
+        "fetch_ms": 3899.21,
+        "bi_encoder_ms": 2506.06,
+        "cross_encoder_ms": 1582.35,
+        "direct_cross_encoder_ms": 2263.49879999907
+      }
+    },
+    {
+      "id": "q25",
+      "category": "typo",
+      "query": "diffrence between supervised and unsupervised lerning",
+      "cohort": "original_30",
+      "family": "q25",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5294117647058824,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 4922.09,
+        "bi_encoder_ms": 2340.4,
+        "cross_encoder_ms": 1266.6,
+        "direct_cross_encoder_ms": 2463.030199996865
+      }
+    },
+    {
+      "id": "q26",
+      "category": "typo",
+      "query": "how to creat a python virtual enviroment",
+      "cohort": "original_30",
+      "family": "q26",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7808192186449511,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.731219838408024,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47058823529411764,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 3260.0,
+        "bi_encoder_ms": 3084.91,
+        "cross_encoder_ms": 1110.85,
+        "direct_cross_encoder_ms": 2749.315499997465
+      }
+    },
+    {
+      "id": "q27",
+      "category": "factual",
+      "query": "why is the sky blue",
+      "cohort": "original_30",
+      "family": "q27",
+      "candidate_count": 17,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6343169226155623,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7860137352654724,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.6,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 6,
+      "timings_ms": {
+        "fetch_ms": 2371.28,
+        "bi_encoder_ms": 1629.54,
+        "cross_encoder_ms": 1072.25,
+        "direct_cross_encoder_ms": 1691.3375000003725
+      }
+    },
+    {
+      "id": "q28",
+      "category": "factual",
+      "query": "what causes ocean tides",
+      "cohort": "original_30",
+      "family": "q28",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5258744542787339,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 3364.79,
+        "bi_encoder_ms": 1821.69,
+        "cross_encoder_ms": 1046.11,
+        "direct_cross_encoder_ms": 2138.128399998095
+      }
+    },
+    {
+      "id": "q29",
+      "category": "factual",
+      "query": "who invented the World Wide Web",
+      "cohort": "original_30",
+      "family": "q29",
+      "candidate_count": 18,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 4213.72,
+        "bi_encoder_ms": 2018.0,
+        "cross_encoder_ms": 1167.59,
+        "direct_cross_encoder_ms": 2019.7751999985485
+      }
+    },
+    {
+      "id": "q30",
+      "category": "factual",
+      "query": "why does salt melt ice",
+      "cohort": "original_30",
+      "family": "q30",
+      "candidate_count": 19,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5840898099002949,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.4666666666666667,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 2140.58,
+        "bi_encoder_ms": 1857.11,
+        "cross_encoder_ms": 962.5,
+        "direct_cross_encoder_ms": 1878.2209000019066
+      }
+    },
+    {
+      "id": "q31",
+      "category": "definition",
+      "query": "what is a confidence interval in statistics",
+      "domain": "statistics",
+      "cohort": "new_70",
+      "family": "confidence_intervals",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 5814.18,
+        "bi_encoder_ms": 3171.34,
+        "cross_encoder_ms": 1618.3,
+        "direct_cross_encoder_ms": 3235.037700000248
+      }
+    },
+    {
+      "id": "q32",
+      "category": "definition",
+      "query": "what is convergent evolution",
+      "domain": "biology",
+      "cohort": "new_70",
+      "family": "q32",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2677.86,
+        "bi_encoder_ms": 1711.29,
+        "cross_encoder_ms": 861.56,
+        "direct_cross_encoder_ms": 1658.7343999999575
+      }
+    },
+    {
+      "id": "q33",
+      "category": "definition",
+      "query": "what is opportunity cost with an everyday example",
+      "domain": "economics",
+      "cohort": "new_70",
+      "family": "q33",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2580.62,
+        "bi_encoder_ms": 2293.03,
+        "cross_encoder_ms": 1254.75,
+        "direct_cross_encoder_ms": 2594.8232999980974
+      }
+    },
+    {
+      "id": "q34",
+      "category": "definition",
+      "query": "what is a rain shadow",
+      "domain": "geography",
+      "cohort": "new_70",
+      "family": "rain_shadow",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2275.02,
+        "bi_encoder_ms": 2052.68,
+        "cross_encoder_ms": 970.68,
+        "direct_cross_encoder_ms": 2037.8377999986697
+      }
+    },
+    {
+      "id": "q35",
+      "category": "definition",
+      "query": "what is depth of field in photography",
+      "domain": "photography",
+      "cohort": "new_70",
+      "family": "q35",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 4419.75,
+        "bi_encoder_ms": 1815.23,
+        "cross_encoder_ms": 984.41,
+        "direct_cross_encoder_ms": 1854.5990000020538
+      }
+    },
+    {
+      "id": "q36",
+      "category": "definition",
+      "query": "what is the difference between tolerance and allowance in engineering drawings",
+      "domain": "manufacturing",
+      "cohort": "new_70",
+      "family": "q36",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3031.67,
+        "bi_encoder_ms": 2040.13,
+        "cross_encoder_ms": 1095.83,
+        "direct_cross_encoder_ms": 2730.2073999999266
+      }
+    },
+    {
+      "id": "q37",
+      "category": "technical",
+      "query": "how does a buck converter reduce voltage",
+      "domain": "electronics",
+      "cohort": "new_70",
+      "family": "q37",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 3977.87,
+        "bi_encoder_ms": 2572.79,
+        "cross_encoder_ms": 1037.83,
+        "direct_cross_encoder_ms": 2519.1254999990633
+      }
+    },
+    {
+      "id": "q38",
+      "category": "technical",
+      "query": "why do heat pumps work when the outside air is cold",
+      "domain": "energy",
+      "cohort": "new_70",
+      "family": "q38",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5858654647193313,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.6608397947263838,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6608397947263838,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2686.89,
+        "bi_encoder_ms": 2223.85,
+        "cross_encoder_ms": 1161.27,
+        "direct_cross_encoder_ms": 2664.7979999979725
+      }
+    },
+    {
+      "id": "q39",
+      "category": "technical",
+      "query": "why does an emulsion separate and how does an emulsifier prevent it",
+      "domain": "chemistry",
+      "cohort": "new_70",
+      "family": "q39",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3295.23,
+        "bi_encoder_ms": 2422.74,
+        "cross_encoder_ms": 1312.34,
+        "direct_cross_encoder_ms": 2648.4213000003365
+      }
+    },
+    {
+      "id": "q40",
+      "category": "technical",
+      "query": "how does the Euclidean algorithm find the greatest common divisor",
+      "domain": "mathematics",
+      "cohort": "new_70",
+      "family": "q40",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7860137352654724,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 3814.74,
+        "bi_encoder_ms": 4028.95,
+        "cross_encoder_ms": 1668.79,
+        "direct_cross_encoder_ms": 3988.9770000008866
+      }
+    },
+    {
+      "id": "q41",
+      "category": "technical",
+      "query": "why does tempering reduce the brittleness of hardened steel",
+      "domain": "materials",
+      "cohort": "new_70",
+      "family": "q41",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2608.91,
+        "bi_encoder_ms": 2455.58,
+        "cross_encoder_ms": 1145.4,
+        "direct_cross_encoder_ms": 2676.1740000001737
+      }
+    },
+    {
+      "id": "q42",
+      "category": "comparison",
+      "query": "Apache Parquet versus CSV for analytical queries",
+      "domain": "data_engineering",
+      "cohort": "new_70",
+      "family": "q42",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2279.25,
+        "bi_encoder_ms": 2917.03,
+        "cross_encoder_ms": 1395.22,
+        "direct_cross_encoder_ms": 2926.2075000006007
+      }
+    },
+    {
+      "id": "q43",
+      "category": "comparison",
+      "query": "how do mitosis and meiosis differ in their products",
+      "domain": "biology",
+      "cohort": "new_70",
+      "family": "q43",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2924.74,
+        "bi_encoder_ms": 2606.11,
+        "cross_encoder_ms": 1254.78,
+        "direct_cross_encoder_ms": 2582.8251999992062
+      }
+    },
+    {
+      "id": "q44",
+      "category": "comparison",
+      "query": "dynamic versus condenser microphones in an untreated room",
+      "domain": "audio",
+      "cohort": "new_70",
+      "family": "q44",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2419.56,
+        "bi_encoder_ms": 2619.67,
+        "cross_encoder_ms": 1401.22,
+        "direct_cross_encoder_ms": 2828.2121000011102
+      }
+    },
+    {
+      "id": "q45",
+      "category": "comparison",
+      "query": "thermoplastics versus thermosetting polymers can both be remelted",
+      "domain": "materials",
+      "cohort": "new_70",
+      "family": "q45",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.18332475318020194,
+          "precision": 0.2
+        },
+        "bi_encoder": {
+          "ndcg": 0.0,
+          "precision": 0.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.23133008269506616,
+          "precision": 0.2
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5499742595406059,
+          "precision": 0.4
+        }
+      },
+      "shortlist_relevant_retention": 0.3333333333333333,
+      "shortlist_oracle_ndcg_at_5": 0.46579097037257516,
+      "relevant_candidates_discarded": 4,
+      "timings_ms": {
+        "fetch_ms": 2519.86,
+        "bi_encoder_ms": 3017.47,
+        "cross_encoder_ms": 1393.23,
+        "direct_cross_encoder_ms": 3201.5738999980385
+      }
+    },
+    {
+      "id": "q46",
+      "category": "comparison",
+      "query": "spaced repetition versus rereading for long term retention",
+      "domain": "education",
+      "cohort": "new_70",
+      "family": "q46",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2627.11,
+        "bi_encoder_ms": 2280.89,
+        "cross_encoder_ms": 1300.94,
+        "direct_cross_encoder_ms": 2396.538500001043
+      }
+    },
+    {
+      "id": "q47",
+      "category": "how_to",
+      "query": "how to calculate a weighted average when group sizes differ",
+      "domain": "statistics",
+      "cohort": "new_70",
+      "family": "q47",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3261.69,
+        "bi_encoder_ms": 3963.79,
+        "cross_encoder_ms": 1691.43,
+        "direct_cross_encoder_ms": 3876.684099999693
+      }
+    },
+    {
+      "id": "q48",
+      "category": "how_to",
+      "query": "how to photograph a waterfall with a slow shutter speed in daylight",
+      "domain": "photography",
+      "cohort": "new_70",
+      "family": "q48",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.7808192186449511,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2910.99,
+        "bi_encoder_ms": 2892.68,
+        "cross_encoder_ms": 1443.24,
+        "direct_cross_encoder_ms": 2857.573000001139
+      }
+    },
+    {
+      "id": "q49",
+      "category": "how_to",
+      "query": "how to tell when homemade compost is ready to use",
+      "domain": "gardening",
+      "cohort": "new_70",
+      "family": "q49",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2396.24,
+        "bi_encoder_ms": 2695.06,
+        "cross_encoder_ms": 1333.79,
+        "direct_cross_encoder_ms": 3108.3829999988666
+      }
+    },
+    {
+      "id": "q50",
+      "category": "how_to",
+      "query": "how to rescue a split mayonnaise",
+      "domain": "cooking",
+      "cohort": "new_70",
+      "family": "q50",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2448.99,
+        "bi_encoder_ms": 2699.8,
+        "cross_encoder_ms": 1449.1,
+        "direct_cross_encoder_ms": 2756.474400001025
+      }
+    },
+    {
+      "id": "q51",
+      "category": "how_to",
+      "query": "how to deduplicate a list of dictionaries by one key in Python while preserving order",
+      "domain": "programming",
+      "cohort": "new_70",
+      "family": "q51",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.731219838408024,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7860137352654724,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.6608397947263838,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7860137352654724,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2868.77,
+        "bi_encoder_ms": 3996.3,
+        "cross_encoder_ms": 2020.05,
+        "direct_cross_encoder_ms": 4176.1096000009275
+      }
+    },
+    {
+      "id": "q52",
+      "category": "how_to",
+      "query": "how to read the resistance of a four band resistor",
+      "domain": "electronics",
+      "cohort": "new_70",
+      "family": "q52",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8027478044303603,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3414.08,
+        "bi_encoder_ms": 4244.13,
+        "cross_encoder_ms": 1585.87,
+        "direct_cross_encoder_ms": 4208.902700000181
+      }
+    },
+    {
+      "id": "q53",
+      "category": "ambiguous",
+      "query": "rust ownership",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q53",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3838.71,
+        "bi_encoder_ms": 3991.92,
+        "cross_encoder_ms": 1527.5,
+        "direct_cross_encoder_ms": 3283.280499999819
+      }
+    },
+    {
+      "id": "q54",
+      "category": "ambiguous",
+      "query": "apple storage",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q54",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.6582973776825884,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6345914563262909,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.46330760591184034,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5680646077290986,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 0.8050102282292517,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2701.34,
+        "bi_encoder_ms": 2922.67,
+        "cross_encoder_ms": 1397.01,
+        "direct_cross_encoder_ms": 2797.3200999986148
+      }
+    },
+    {
+      "id": "q55",
+      "category": "ambiguous",
+      "query": "bass frequency",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q55",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 5063.15,
+        "bi_encoder_ms": 2838.04,
+        "cross_encoder_ms": 1190.22,
+        "direct_cross_encoder_ms": 2801.706299997022
+      }
+    },
+    {
+      "id": "q56",
+      "category": "ambiguous",
+      "query": "saturn rings",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q56",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3533.34,
+        "bi_encoder_ms": 2485.34,
+        "cross_encoder_ms": 1269.63,
+        "direct_cross_encoder_ms": 2400.8127999986755
+      }
+    },
+    {
+      "id": "q57",
+      "category": "ambiguous",
+      "query": "bridge load",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q57",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6343169226155623,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6258236241410682,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2621.72,
+        "bi_encoder_ms": 3412.16,
+        "cross_encoder_ms": 1643.4,
+        "direct_cross_encoder_ms": 3300.366799998301
+      }
+    },
+    {
+      "id": "q58",
+      "category": "ambiguous",
+      "query": "spring tension",
+      "domain": "ambiguous",
+      "cohort": "new_70",
+      "family": "q58",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3585.16,
+        "bi_encoder_ms": 2886.39,
+        "cross_encoder_ms": 1108.44,
+        "direct_cross_encoder_ms": 2358.6135000005015
+      }
+    },
+    {
+      "id": "q59",
+      "category": "typo",
+      "query": "why do volcanos ocur at tectonic plate boundries",
+      "domain": "geography",
+      "cohort": "new_70",
+      "family": "q59",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2716.7,
+        "bi_encoder_ms": 2470.13,
+        "cross_encoder_ms": 1470.09,
+        "direct_cross_encoder_ms": 2806.605899997521
+      }
+    },
+    {
+      "id": "q60",
+      "category": "typo",
+      "query": "why dos bread dough not rize",
+      "domain": "cooking",
+      "cohort": "new_70",
+      "family": "q60",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7058448886378986,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5555555555555556,
+      "shortlist_oracle_ndcg_at_5": 0.8415580415114009,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 2865.67,
+        "bi_encoder_ms": 2656.0,
+        "cross_encoder_ms": 1364.47,
+        "direct_cross_encoder_ms": 2700.8280999980343
+      }
+    },
+    {
+      "id": "q61",
+      "category": "typo",
+      "query": "diffrence between refelction and refraction of light",
+      "domain": "physics",
+      "cohort": "new_70",
+      "family": "q61",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.45580830954768575,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.6477522099264775,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6477522099264775,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2959.64,
+        "bi_encoder_ms": 2775.66,
+        "cross_encoder_ms": 1273.06,
+        "direct_cross_encoder_ms": 2816.007900000841
+      }
+    },
+    {
+      "id": "q62",
+      "category": "typo",
+      "query": "how to fix modulenotfounderror after instalng with pip",
+      "domain": "programming",
+      "cohort": "new_70",
+      "family": "q62",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8777221344374128,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5294117647058824,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 3516.66,
+        "bi_encoder_ms": 2488.36,
+        "cross_encoder_ms": 1480.65,
+        "direct_cross_encoder_ms": 2896.7550000015763
+      }
+    },
+    {
+      "id": "q63",
+      "category": "typo",
+      "query": "what is survivorship bais in statisitcs",
+      "domain": "statistics",
+      "cohort": "new_70",
+      "family": "q63",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2221.06,
+        "bi_encoder_ms": 2497.9,
+        "cross_encoder_ms": 1491.79,
+        "direct_cross_encoder_ms": 2742.821300002106
+      }
+    },
+    {
+      "id": "q64",
+      "category": "typo",
+      "query": "how to germnate tomato seads indoors",
+      "domain": "gardening",
+      "cohort": "new_70",
+      "family": "q64",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5294117647058824,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 3277.38,
+        "bi_encoder_ms": 2942.94,
+        "cross_encoder_ms": 1328.35,
+        "direct_cross_encoder_ms": 2512.5116000017442
+      }
+    },
+    {
+      "id": "q65",
+      "category": "factual",
+      "query": "why was the Suez Canal built",
+      "domain": "history",
+      "cohort": "new_70",
+      "family": "q65",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.6322960693158765,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.6639129154876755,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.8489789197007895,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8489789197007895,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5384615384615384,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 6,
+      "timings_ms": {
+        "fetch_ms": 1913.66,
+        "bi_encoder_ms": 2361.53,
+        "cross_encoder_ms": 1182.63,
+        "direct_cross_encoder_ms": 2289.816000000428
+      }
+    },
+    {
+      "id": "q66",
+      "category": "factual",
+      "query": "why is a day on Venus longer than its year",
+      "domain": "astronomy",
+      "cohort": "new_70",
+      "family": "q66",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2191.71,
+        "bi_encoder_ms": 2657.84,
+        "cross_encoder_ms": 1391.58,
+        "direct_cross_encoder_ms": 2651.0617999992974
+      }
+    },
+    {
+      "id": "q67",
+      "category": "factual",
+      "query": "how can penguins keep their feet from freezing",
+      "domain": "biology",
+      "cohort": "new_70",
+      "family": "q67",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 1820.1,
+        "bi_encoder_ms": 2444.54,
+        "cross_encoder_ms": 1383.46,
+        "direct_cross_encoder_ms": 2260.4986999976973
+      }
+    },
+    {
+      "id": "q68",
+      "category": "factual",
+      "query": "why do rivers form meanders",
+      "domain": "geography",
+      "cohort": "new_70",
+      "family": "q68",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5393097415896492,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.8040708765078748,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 1983.95,
+        "bi_encoder_ms": 2135.11,
+        "cross_encoder_ms": 1121.24,
+        "direct_cross_encoder_ms": 2242.9164000022865
+      }
+    },
+    {
+      "id": "q69",
+      "category": "factual",
+      "query": "why does a metal spoon feel colder than a wooden spoon at the same temperature",
+      "domain": "physics",
+      "cohort": "new_70",
+      "family": "q69",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 3069.39,
+        "bi_encoder_ms": 2547.6,
+        "cross_encoder_ms": 1389.41,
+        "direct_cross_encoder_ms": 3101.687200000015
+      }
+    },
+    {
+      "id": "q70",
+      "category": "factual",
+      "query": "what role did the Rosetta Stone play in deciphering Egyptian hieroglyphs",
+      "domain": "history",
+      "cohort": "new_70",
+      "family": "q70",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2617.81,
+        "bi_encoder_ms": 2463.38,
+        "cross_encoder_ms": 1175.99,
+        "direct_cross_encoder_ms": 2559.111299997312
+      }
+    },
+    {
+      "id": "q71",
+      "category": "troubleshooting",
+      "query": "my Python list changes when I modify a different list assigned with equals why",
+      "domain": "programming",
+      "cohort": "new_70",
+      "family": "q71",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.4703652827859579,
+          "precision": 0.4
+        },
+        "bi_encoder": {
+          "ndcg": 0.6164336326286644,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.5649710554157135,
+          "precision": 0.6
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5649710554157135,
+          "precision": 0.6
+        }
+      },
+      "shortlist_relevant_retention": 0.5333333333333333,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 1989.96,
+        "bi_encoder_ms": 3724.96,
+        "cross_encoder_ms": 1956.68,
+        "direct_cross_encoder_ms": 4012.071699999069
+      }
+    },
+    {
+      "id": "q72",
+      "category": "troubleshooting",
+      "query": "SQL left join loses rows after adding a where condition on the right table",
+      "domain": "databases",
+      "cohort": "new_70",
+      "family": "q72",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2300.07,
+        "bi_encoder_ms": 2456.4,
+        "cross_encoder_ms": 1377.67,
+        "direct_cross_encoder_ms": 2908.273500001087
+      }
+    },
+    {
+      "id": "q73",
+      "category": "troubleshooting",
+      "query": "website works by IP address but not by domain name what should I check",
+      "domain": "networking",
+      "cohort": "new_70",
+      "family": "q73",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.6884243782136499,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.43086857173413473,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.5120390570529751,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6258236241410682,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5625,
+      "shortlist_oracle_ndcg_at_5": 0.7446551257189392,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 3321.01,
+        "bi_encoder_ms": 3380.42,
+        "cross_encoder_ms": 1839.86,
+        "direct_cross_encoder_ms": 3452.897400002257
+      }
+    },
+    {
+      "id": "q74",
+      "category": "troubleshooting",
+      "query": "Docker container exits immediately after starting an interactive shell",
+      "domain": "containers",
+      "cohort": "new_70",
+      "family": "q74",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2198.07,
+        "bi_encoder_ms": 3142.3,
+        "cross_encoder_ms": 1551.23,
+        "direct_cross_encoder_ms": 3674.335899999278
+      }
+    },
+    {
+      "id": "q75",
+      "category": "troubleshooting",
+      "query": "USB microphone audio is clipping even when the software volume is low",
+      "domain": "audio",
+      "cohort": "new_70",
+      "family": "q75",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.596829757612036,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.3284835422067424,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.4444444444444444,
+      "shortlist_oracle_ndcg_at_5": 0.8415580415114009,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3367.4,
+        "bi_encoder_ms": 2726.24,
+        "cross_encoder_ms": 1321.0,
+        "direct_cross_encoder_ms": 2921.070000000327
+      }
+    },
+    {
+      "id": "q76",
+      "category": "troubleshooting",
+      "query": "indoor photos have horizontal dark bands under LED lights",
+      "domain": "photography",
+      "cohort": "new_70",
+      "family": "q76",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6223772601563521,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6004486743709427,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6004486743709427,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5555555555555556,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 1850.27,
+        "bi_encoder_ms": 2429.59,
+        "cross_encoder_ms": 1344.08,
+        "direct_cross_encoder_ms": 2317.32440000269
+      }
+    },
+    {
+      "id": "q77",
+      "category": "troubleshooting",
+      "query": "seedlings grow tall and thin and fall over near a window",
+      "domain": "gardening",
+      "cohort": "new_70",
+      "family": "q77",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 1884.36,
+        "bi_encoder_ms": 2207.52,
+        "cross_encoder_ms": 1214.17,
+        "direct_cross_encoder_ms": 2394.6339999965858
+      }
+    },
+    {
+      "id": "q78",
+      "category": "troubleshooting",
+      "query": "rice is burnt on the bottom but still hard on top what went wrong",
+      "domain": "cooking",
+      "cohort": "new_70",
+      "family": "q78",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6123883368301529,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.7192801759488139,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.47368421052631576,
+      "shortlist_oracle_ndcg_at_5": 0.8415580415114009,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2697.68,
+        "bi_encoder_ms": 2322.74,
+        "cross_encoder_ms": 1278.37,
+        "direct_cross_encoder_ms": 2480.934300001536
+      }
+    },
+    {
+      "id": "q79",
+      "category": "troubleshooting",
+      "query": "breadboard LED does not light even though supply voltage is present",
+      "domain": "electronics",
+      "cohort": "new_70",
+      "family": "q79",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.3978351816383675,
+          "precision": 0.6
+        },
+        "bi_encoder": {
+          "ndcg": 0.7087563050305725,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.4258858761227243,
+          "precision": 0.6
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.315917548215854,
+          "precision": 0.4
+        }
+      },
+      "shortlist_relevant_retention": 0.4666666666666667,
+      "shortlist_oracle_ndcg_at_5": 0.90976723004651,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 3169.89,
+        "bi_encoder_ms": 2443.69,
+        "cross_encoder_ms": 1165.3,
+        "direct_cross_encoder_ms": 2744.162099999812
+      }
+    },
+    {
+      "id": "q80",
+      "category": "troubleshooting",
+      "query": "pandas merge unexpectedly increases the number of rows",
+      "domain": "data_engineering",
+      "cohort": "new_70",
+      "family": "q80",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5120390570529751,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.7446551257189392,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7446551257189392,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5555555555555556,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 2609.37,
+        "bi_encoder_ms": 3031.36,
+        "cross_encoder_ms": 1755.95,
+        "direct_cross_encoder_ms": 3300.4799999980605
+      }
+    },
+    {
+      "id": "q81",
+      "category": "constraint",
+      "query": "read a large text file line by line in Python without loading it all into memory",
+      "domain": "programming",
+      "cohort": "new_70",
+      "family": "q81",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9030970842075382,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2717.9,
+        "bi_encoder_ms": 3829.53,
+        "cross_encoder_ms": 2068.42,
+        "direct_cross_encoder_ms": 4233.00300000119
+      }
+    },
+    {
+      "id": "q82",
+      "category": "constraint",
+      "query": "undo a pushed git commit on a shared branch without rewriting history",
+      "domain": "version_control",
+      "cohort": "new_70",
+      "family": "git_undo",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2943.36,
+        "bi_encoder_ms": 2700.8,
+        "cross_encoder_ms": 1474.36,
+        "direct_cross_encoder_ms": 2739.2237999993085
+      }
+    },
+    {
+      "id": "q83",
+      "category": "constraint",
+      "query": "find customers with no orders using SQL without using NOT IN",
+      "domain": "databases",
+      "cohort": "new_70",
+      "family": "q83",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.5922079036805489,
+          "precision": 0.8
+        },
+        "bi_encoder": {
+          "ndcg": 0.7446551257189392,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.731219838408024,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5625,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 2605.61,
+        "bi_encoder_ms": 3124.64,
+        "cross_encoder_ms": 1446.87,
+        "direct_cross_encoder_ms": 3180.8117000000493
+      }
+    },
+    {
+      "id": "q84",
+      "category": "constraint",
+      "query": "thicken a vegetable soup without dairy or wheat flour",
+      "domain": "cooking",
+      "cohort": "new_70",
+      "family": "q84",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8196294557259916,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6089419728454368,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3716.46,
+        "bi_encoder_ms": 2643.6,
+        "cross_encoder_ms": 1256.06,
+        "direct_cross_encoder_ms": 2572.35270000092
+      }
+    },
+    {
+      "id": "q85",
+      "category": "constraint",
+      "query": "grow herbs indoors on a north facing window without grow lights",
+      "domain": "gardening",
+      "cohort": "new_70",
+      "family": "q85",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.43376594519194994,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.35589424172708223,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5661465126510627,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5294117647058824,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 8,
+      "timings_ms": {
+        "fetch_ms": 2865.61,
+        "bi_encoder_ms": 2035.7,
+        "cross_encoder_ms": 1062.22,
+        "direct_cross_encoder_ms": 2132.3028999977396
+      }
+    },
+    {
+      "id": "q86",
+      "category": "constraint",
+      "query": "measure DC current with a multimeter without shorting the supply",
+      "domain": "electronics",
+      "cohort": "new_70",
+      "family": "q86",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.4285714285714286,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.3666846833642825,
+          "precision": 0.6
+        },
+        "cross_encoder": {
+          "ndcg": 0.7192801759488139,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7192801759488139,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.4444444444444444,
+      "shortlist_oracle_ndcg_at_5": 0.7446551257189392,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2852.56,
+        "bi_encoder_ms": 2218.71,
+        "cross_encoder_ms": 1126.35,
+        "direct_cross_encoder_ms": 2805.900699997437
+      }
+    },
+    {
+      "id": "q87",
+      "category": "constraint",
+      "query": "test whether an integer is a power of two without using logarithms",
+      "domain": "mathematics",
+      "cohort": "new_70",
+      "family": "q87",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.830419897363192,
+          "precision": 0.8
+        },
+        "cross_encoder": {
+          "ndcg": 0.8539316501572934,
+          "precision": 0.8
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8687949224876581,
+          "precision": 0.8
+        }
+      },
+      "shortlist_relevant_retention": 0.5625,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 5580.5,
+        "bi_encoder_ms": 3944.83,
+        "cross_encoder_ms": 1649.23,
+        "direct_cross_encoder_ms": 4670.707299999776
+      }
+    },
+    {
+      "id": "q88",
+      "category": "constraint",
+      "query": "reduce camera shake in low light without a tripod or flash",
+      "domain": "photography",
+      "cohort": "new_70",
+      "family": "q88",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.731219838408024,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6004486743709427,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6089419728454368,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.5120390570529751,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 5473.37,
+        "bi_encoder_ms": 3773.22,
+        "cross_encoder_ms": 1849.93,
+        "direct_cross_encoder_ms": 3890.708300001279
+      }
+    },
+    {
+      "id": "q89",
+      "category": "constraint",
+      "query": "select the latest row per group in SQL when timestamps can tie",
+      "domain": "data_engineering",
+      "cohort": "new_70",
+      "family": "q89",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.5254743443638903,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3161.98,
+        "bi_encoder_ms": 2901.78,
+        "cross_encoder_ms": 1170.72,
+        "direct_cross_encoder_ms": 3310.7510000008915
+      }
+    },
+    {
+      "id": "q90",
+      "category": "constraint",
+      "query": "design an LRU cache with constant time get and put operations",
+      "domain": "computer_science",
+      "cohort": "new_70",
+      "family": "q90",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5882352941176471,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 7,
+      "timings_ms": {
+        "fetch_ms": 4972.39,
+        "bi_encoder_ms": 3474.35,
+        "cross_encoder_ms": 1785.53,
+        "direct_cross_encoder_ms": 3422.429199999897
+      }
+    },
+    {
+      "id": "q91",
+      "category": "multi_part",
+      "query": "what is data leakage in machine learning and how can a pipeline prevent it during cross validation",
+      "domain": "machine_learning",
+      "cohort": "new_70",
+      "family": "q91",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8027478044303603,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.7092912526226147,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 3126.45,
+        "bi_encoder_ms": 2216.81,
+        "cross_encoder_ms": 1281.67,
+        "direct_cross_encoder_ms": 2899.496000001818
+      }
+    },
+    {
+      "id": "q92",
+      "category": "multi_part",
+      "query": "how do a confidence interval and a prediction interval differ and which one is wider",
+      "domain": "statistics",
+      "cohort": "new_70",
+      "family": "confidence_intervals",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2459.58,
+        "bi_encoder_ms": 2638.59,
+        "cross_encoder_ms": 1262.61,
+        "direct_cross_encoder_ms": 2328.9538999997603
+      }
+    },
+    {
+      "id": "q93",
+      "category": "multi_part",
+      "query": "how does fertilizer runoff cause an algal bloom and why does oxygen then decrease",
+      "domain": "ecology",
+      "cohort": "new_70",
+      "family": "q93",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2830.63,
+        "bi_encoder_ms": 2170.95,
+        "cross_encoder_ms": 1329.19,
+        "direct_cross_encoder_ms": 2388.4502000000793
+      }
+    },
+    {
+      "id": "q94",
+      "category": "multi_part",
+      "query": "how do lithium ion batteries store energy and why does capacity decline with cycling",
+      "domain": "energy",
+      "cohort": "new_70",
+      "family": "q94",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.7775786113636151,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.8952429981827418,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.8952429981827418,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 0.90976723004651,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 2758.28,
+        "bi_encoder_ms": 2164.37,
+        "cross_encoder_ms": 1182.72,
+        "direct_cross_encoder_ms": 2408.946100000321
+      }
+    },
+    {
+      "id": "q95",
+      "category": "multi_part",
+      "query": "what causes a database deadlock and how is it different from a long running lock wait",
+      "domain": "databases",
+      "cohort": "new_70",
+      "family": "q95",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8415580415114009,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.6477522099264775,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.7058448886378986,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.6223772601563521,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 3322.07,
+        "bi_encoder_ms": 2300.34,
+        "cross_encoder_ms": 1266.63,
+        "direct_cross_encoder_ms": 2791.570099998353
+      }
+    },
+    {
+      "id": "q96",
+      "category": "multi_part",
+      "query": "why does the Moon show the same face to Earth and does it still rotate",
+      "domain": "astronomy",
+      "cohort": "new_70",
+      "family": "q96",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2748.54,
+        "bi_encoder_ms": 3007.88,
+        "cross_encoder_ms": 1341.3,
+        "direct_cross_encoder_ms": 3096.750200002134
+      }
+    },
+    {
+      "id": "q97",
+      "category": "multi_part",
+      "query": "what is an idempotent HTTP request and why does it matter when retrying after a timeout",
+      "domain": "programming",
+      "cohort": "new_70",
+      "family": "q97",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.7942545059558663,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5120390570529751,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6477522099264775,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.72272653993353,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 0.8415580415114009,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 4036.77,
+        "bi_encoder_ms": 3027.81,
+        "cross_encoder_ms": 1480.77,
+        "direct_cross_encoder_ms": 3037.893000000622
+      }
+    },
+    {
+      "id": "q98",
+      "category": "multi_part",
+      "query": "why does stainless steel resist corrosion and under what conditions can it still rust",
+      "domain": "materials",
+      "cohort": "new_70",
+      "family": "q98",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.8061941684150765,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.5870133870600276,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.6004486743709427,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.7092912526226147,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5263157894736842,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 9,
+      "timings_ms": {
+        "fetch_ms": 3281.16,
+        "bi_encoder_ms": 2256.79,
+        "cross_encoder_ms": 1196.7,
+        "direct_cross_encoder_ms": 2388.5109999973793
+      }
+    },
+    {
+      "id": "q99",
+      "category": "multi_part",
+      "query": "how do mountains affect rainfall on the windward and leeward sides",
+      "domain": "geography",
+      "cohort": "new_70",
+      "family": "rain_shadow",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 1.0,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 1.0,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 2515.2,
+        "bi_encoder_ms": 3604.3,
+        "cross_encoder_ms": 1842.45,
+        "direct_cross_encoder_ms": 3817.4048999972
+      }
+    },
+    {
+      "id": "q100",
+      "category": "multi_part",
+      "query": "what is retrieval practice and how can feedback improve its effectiveness",
+      "domain": "education",
+      "cohort": "new_70",
+      "family": "q100",
+      "candidate_count": 20,
+      "methods": {
+        "provider": {
+          "ndcg": 0.6839163028524893,
+          "precision": 1.0
+        },
+        "bi_encoder": {
+          "ndcg": 0.8281227542004858,
+          "precision": 1.0
+        },
+        "cross_encoder": {
+          "ndcg": 0.9250256699929476,
+          "precision": 1.0
+        },
+        "direct_cross_encoder": {
+          "ndcg": 0.9165323715184533,
+          "precision": 1.0
+        }
+      },
+      "shortlist_relevant_retention": 0.5,
+      "shortlist_oracle_ndcg_at_5": 0.9250256699929476,
+      "relevant_candidates_discarded": 10,
+      "timings_ms": {
+        "fetch_ms": 4022.49,
+        "bi_encoder_ms": 2401.78,
+        "cross_encoder_ms": 1213.13,
+        "direct_cross_encoder_ms": 2456.7045999974653
+      }
+    }
+  ],
+  "human_grades_completed": 0,
+  "categories": {
+    "ambiguous": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.874885782180241,
+        "bi_encoder": 0.8129208704473704,
+        "cross_encoder": 0.8083475232351052,
+        "direct_cross_encoder": 0.8287779995634487
+      }
+    },
+    "comparison": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.8412678179659193,
+        "bi_encoder": 0.6761997839064109,
+        "cross_encoder": 0.8627942337048046,
+        "direct_cross_encoder": 0.8558974850723738
+      }
+    },
+    "constraint": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.7877922189394835,
+        "bi_encoder": 0.7623726535935784,
+        "cross_encoder": 0.7803235521925035,
+        "direct_cross_encoder": 0.8072903510926529
+      }
+    },
+    "definition": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.9722726539933529,
+        "bi_encoder": 0.9238211960971221,
+        "cross_encoder": 0.9587013387060027,
+        "direct_cross_encoder": 0.9587013387060027
+      }
+    },
+    "factual": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.9376951195034815,
+        "bi_encoder": 0.7872529513864863,
+        "cross_encoder": 0.9494607837720065,
+        "direct_cross_encoder": 0.9485043994952157
+      }
+    },
+    "how_to": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.8596780040009572,
+        "bi_encoder": 0.7939181102292714,
+        "cross_encoder": 0.8343215286514922,
+        "direct_cross_encoder": 0.8323382555876326
+      }
+    },
+    "multi_part": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.8845203194683647,
+        "bi_encoder": 0.7961447992449018,
+        "cross_encoder": 0.8483605693733622,
+        "direct_cross_encoder": 0.8588896962347222
+      }
+    },
+    "technical": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.8770230568058557,
+        "bi_encoder": 0.7598602972880709,
+        "cross_encoder": 0.8530398043556466,
+        "direct_cross_encoder": 0.8570853854871522
+      }
+    },
+    "troubleshooting": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.7620836265902481,
+        "bi_encoder": 0.6625601211595461,
+        "cross_encoder": 0.7320428388823542,
+        "direct_cross_encoder": 0.7399218958011817
+      }
+    },
+    "typo": {
+      "completed": 10,
+      "ndcg": {
+        "provider": 0.9389361081575545,
+        "bi_encoder": 0.8129934478261506,
+        "cross_encoder": 0.8917881680009307,
+        "direct_cross_encoder": 0.9014784595801768
+      }
+    }
+  },
+  "shortlist_diagnostic": {
+    "mean_best_possible_ndcg_at_5": 0.9656749434012086,
+    "queries_losing_ideal_top5_gain": 24,
+    "queries_with_defined_ideal": 100,
+    "interpretation": "Oracle sorting within the bi-encoder top 10, normalized against the full frozen pool. Losing relevant candidates alone does not prove top-5 quality is constrained."
+  }
+}

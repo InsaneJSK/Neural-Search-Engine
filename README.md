@@ -9,7 +9,7 @@ answer. The web frontend shows sources first, then generates a cited answer usin
 Groq with local Ollama fallback. Both ranking models stay loaded between requests.
 
 [Demo screenshots](docs/demo-gallery.md) · [Run locally](#run-locally) · [Workflow guide](docs/prototype.md) ·
-[Evaluation](evals/results/2026-09-21-tavily.md) ·
+[Evaluation](evals/results/2026-11-30-ablation/README.md) ·
 [Training and technical reference](TECHNICAL_REFERENCE.md) ·
 [Validation record](docs/prototype-validation.md)
 
@@ -90,19 +90,44 @@ Citation IDs provide traceability; factual verification is not performed.*
 
 ## Evaluation
 
-All **30 queries** completed in the recorded Tavily evaluation:
+The expanded ablation covers **100 queries across 10 categories**, **1,951 frozen
+snippets**, and four ranking methods using the same trained checkpoints. It adds
+70 questions to the original 30 and reports both cohorts separately.
 
-| Ranking | nDCG@5 | Precision@5 | Mean retrieval latency |
-| --- | ---: | ---: | ---: |
-| Tavily provider order | 0.8788 | 0.96 | 3.17 s |
-| Bi-encoder | 0.7153 | 0.82 | 6.57 s |
-| Bi-encoder + cross-encoder | 0.8711 | 0.96 | 8.25 s |
+| Ranking | nDCG@5 | Precision@5 |
+| --- | ---: | ---: |
+| Tavily provider order | 0.8736 | 0.960 |
+| Bi-encoder only | 0.7788 | 0.904 |
+| Bi-encoder + cross-encoder (production pipeline) | 0.8519 | 0.960 |
+| Direct cross-encoder over all candidates (experiment) | 0.8589 | 0.964 |
 
-**The trained pipeline did not outperform Tavily in this run.** Cross-encoder
-reranking recovered most of the dense stage's quality loss, but added latency.
-Labels came from an unvalidated local `qwen3:4b` judge; these results measure
-snippet relevance, not factual answer correctness. Latency excludes model startup
-and answer generation. [Exact results and run provenance](evals/results/2026-09-21-tavily.md).
+**The cross-encoder stage improves nDCG@5 over bi-encoder-only ranking by
+0.0731**, with a 95% paired cluster-bootstrap interval of **[0.0413, 0.1068]**.
+Tavily retains the highest mean; the pipeline-versus-Tavily interval includes zero.
+These findings do not establish a win over Tavily or isolate the benefit of
+fine-tuning against a matched pretrained baseline.
+
+A separate CPU benchmark (**10 queries × 3 methods × 3 balanced repeats**) found
+direct cross-ranking used **29.4% less ranking time** than the two-stage pipeline:
+2.695 s versus 3.820 s on this PC. This excludes model loading, web fetching, and
+answer generation. Direct cross-ranking remains an experiment; the production
+pipeline is unchanged.
+
+Labels are unvalidated local `qwen3:4b` judgments of snippet relevance, not factual
+answer correctness. A blind 100-snippet second-model review achieved 65% exact
+agreement and 91% binary relevance agreement; it is not human validation. The
+curated sample and label uncertainty limit generalization.
+
+[Full results, cohort comparisons, uncertainty, and limitations](evals/results/2026-11-30-ablation/README.md) ·
+[Reproduction guide](evals/ABLATION.md) ·
+[Original 30-query evaluation](evals/results/2026-09-21-tavily.md)
+
+After installing dependencies, reproduce the statistics and integrity checks from
+the committed snapshots, scores, and labels without API calls or model downloads:
+
+```powershell
+uv run --locked ablation.py replay
+```
 
 ## Run locally
 

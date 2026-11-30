@@ -200,6 +200,23 @@ Provider API keys are never included in manifests or saved request parameters.
 
 Implementation: [evaluation.py](../nse/evaluation.py).
 
+## Expanded four-way ablation
+
+The [100-query study](results/2026-11-30-ablation/README.md) adds a direct
+cross-encoder comparison, paired cluster confidence intervals, a repeated CPU
+benchmark, and a blind second-model agreement check. The full frozen candidate
+pools, scores, primary labels, raw judge responses, and secondary labels are
+committed for offline analysis. This is a separate experiment; the three-way
+`eval.py` workflow and original results remain available.
+
+```powershell
+uv run --locked ablation.py replay
+```
+
+See the [ablation reproduction guide](ABLATION.md) for fresh local ranking,
+judging, timing, and artifact verification. Replay uses saved measurements;
+rerunning model inference is an explicit separate step.
+
 The [full 30-query Tavily evaluation](results/2026-09-21-tavily.md) is now recorded
 with its exact summary, per-query report, and provenance. Provider / bi-encoder /
 full reranking nDCG@5 was **0.8788 / 0.7153 / 0.8711**, with precision@5
